@@ -1,0 +1,9 @@
+Flask
+Flask-SQLAlchemy
+psycopg2-binary  # PostgreSQL adapter
+yt-dlp
+pydantic
+openai
+google-genai  # Using Google's Gemini for LLM
+python-dotenv
+PyPDF2

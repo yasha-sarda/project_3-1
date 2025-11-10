@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Accessible Content Platform</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gradient">
+  <header class="topbar">
+    <div class="brand"><a href="index.html">AI Video Summarization And Quiz Generator</a></div>
+    <nav class="nav">
+      <a href="about.html">About</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a id="auth-link" href="login.html">Login / Signup</a>
+    </nav>
+  </header>
+
+  <main class="container hero">
+    <div class="hero-left card glass">
+      <h1 class="title">Convert videos into clear summaries & quick quizzes</h1>
+      <p class="lead">Upload lectures or documents — get concise summaries, synchronized subtitles, and short quizzes to help learning and revision.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="upload.html">Upload Content</a>
+        <a class="btn ghost" href="about.html">Learn More</a>
+      </div>
+
+      <div class="features">
+        <div class="feature"><strong>TTS Transcript</strong><span>Automatic speech-to-text</span></div>
+        <div class="feature"><strong>Smart Summary</strong><span>Concise key points</span></div>
+        <div class="feature"><strong>Auto Quiz</strong><span>MCQs & True/False</span></div>
+      </div>
+    </div>
+
+    <aside class="card hero-right glass">
+      <h3>Test yourself</h3>
+      <p>Try taking a quiz from the summaries you generated.</p>
+      <a class="btn primary block" href="dashboard.html">Quiz</a>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> AI Video Summarization And Quiz Generator
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
+

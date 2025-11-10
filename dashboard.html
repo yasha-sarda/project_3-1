@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Dashboard — Accessible Content</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gradient">
+  <header class="topbar">
+    <div class="brand"><a href="index.html">AI Video Summarization And Quiz Generator</a></div>
+    <nav class="nav">
+      <a href="about.html">About</a>
+      <a href="upload.html">Upload</a>
+      <a id="auth-link" href="login.html">Login / Signup</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card glass">
+      <h2>Your Summaries</h2>
+      <p class="muted">All summaries stored. Click Take Quiz to test your understanding.</p>
+
+      <div id="summariesGrid" class="grid"></div>
+      <p id="noSummaries" class="muted" style="display:none;">No summaries yet. Upload content to get started.</p>
+    </div>
+  </main>
+
+  <!-- Quiz modal -->
+  <div id="quizModal" class="modal" aria-hidden="true">
+    <div class="modal-content card solid">
+      <button class="modal-close" id="closeModal">✕</button>
+      <h3 id="quizTitle">Quiz</h3>
+      <div id="quizQuestions"></div>
+      <div id="quizScore" class="muted" style="margin-top:10px;"></div>
+      <div class="form-actions" style="margin-top:14px;">
+        <button class="btn primary" id="submitQuiz">Submit</button>
+        <button class="btn ghost" id="closeQuiz">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Summary modal -->
+  <div id="summaryModal" class="modal" aria-hidden="true">
+    <div class="modal-content card solid">
+      <button class="modal-close" id="closeSummary">✕</button>
+      <h3 id="summaryTitle">Summary</h3>
+      <div id="summaryBody" class="muted" style="white-space:pre-wrap; margin-top:8px;"></div>
+      <div class="form-actions" style="margin-top:14px;">
+        <button class="btn ghost" id="closeSummaryBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    © <span id="year3"></span> AI Video Summarization And Quiz Generator
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

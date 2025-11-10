@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Upload — Accessible Content</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gradient">
+  <header class="topbar">
+    <div class="brand"><a href="index.html">AI Video Summarization And Quiz Generator</a></div>
+    <nav class="nav">
+      <a href="about.html">About</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a id="auth-link" href="login.html">Login / Signup</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card glass upload-card">
+      <h2>Upload Video or Document</h2>
+      <p class="muted">Supported: MP4, MOV, PDF, URL</p>
+
+      <form id="uploadForm" class="upload-form">
+        <label class="inline" for="urlInput">Or paste a video URL (YouTube, etc.)</label>
+        <input type="url" id="urlInput" placeholder="https://..." style="margin-bottom:12px;" />
+        <div class="muted" style="margin-top:-8px; margin-bottom:12px; font-size:12px;">If a URL is provided, the file picker below is optional.</div>
+        <div id="dropZone" class="drop-zone">
+          <div class="drop-inner">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none"><path d="M12 3v12" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 8l5-5 5 5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div class="drop-text">Choose or drag file here</div>
+            <div class="drop-sub">Supported: MP4 / MOV / PDF</div>
+          </div>
+        </div>
+
+        <div id="selectedFile" class="muted" style="margin-top:8px; display:none;"></div>
+
+        <input type="file" id="fileInput" accept="video/*,application/pdf" />
+        <label for="fileInput" class="file-label">Or click to select a file</label>
+
+        <label class="inline">
+          Language
+          <select id="langSelect">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+          </select>
+        </label>
+
+        <div class="form-actions">
+          <button class="btn primary" id="startBtn" type="submit">Upload & Generate</button>
+          <a class="btn ghost" href="index.html">Back</a>
+        </div>
+
+        <div id="progressBox" class="progress-box" style="display:none;">
+          <div class="progress"><div id="progressBar" style="width:0%"></div></div>
+          <p id="progressText">Processing…</p>
+        </div>
+
+        <p id="uploadMsg" class="muted" style="margin-top:10px;"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    © <span id="year2"></span> AI Video Summarization And Quiz Generator
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
